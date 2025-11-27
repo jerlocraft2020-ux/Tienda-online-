@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Skincare — Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <h1>Skincare</h1>
+      <p>El cuidado de la piel en nosotros</p>
+    </div>
+
+    <div class="auth">
+      <button class="btn ghost" id="btnOpenRegister">Registrarse</button>
+      <button class="btn" id="btnOpenLogin">Ingresar</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="controls">
+      <div class="search">
+        <input id="search" type="search" placeholder="Buscar por nombre, categoría o descripción..." />
+        <select id="categoryFilter"><option value="">Todas las categorías</option></select>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center">
+        <div class="small">Usuario: <span id="currentUser">invitado</span></div>
+      </div>
+    </div>
+
+    <section class="products" id="productsGrid"></section>
+  </main>
+
+  <!-- Cart bar -->
+  <div id="cartBar">
+    <div class="summary">
+      <div id="cartCount">0 items</div>
+      <div id="cartTotal" style="font-weight:800">$0.00</div>
+    </div>
+    <div style="display:flex;gap:8px">
+      <button id="btnToggleCart" class="btn ghost">Ver carrito</button>
+      <button id="btnCheckout" class="btn">Pagar</button>
+    </div>
+  </div>
+
+  <!-- Cart panel -->
+  <aside id="cartPanel"></aside>
+
+  <!-- Modal Backdrop -->
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal" id="modalContent"></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
